@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="410" viewBox="0 0 950 410">
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L10 6 L1 11" fill="none" stroke="#334155" stroke-width="1.5"/></marker></defs>
+  <rect width="950" height="410" fill="white"/>
+  <g font-family="Arial, sans-serif" fill="#172033">
+    <text x="25" y="34" font-size="24" font-weight="bold">После рефакторинга</text>
+    <text x="25" y="59" font-size="14">Оба экрана используют одну функцию вывода карточки</text>
+    <g fill="#f1f5f9" stroke="#475569" stroke-width="1.5">
+      <rect x="25" y="105" width="235" height="90" rx="3"/>
+      <rect x="25" y="270" width="235" height="90" rx="3"/>
+      <rect x="410" y="125" width="335" height="185" rx="3" fill="#e0f2fe"/>
+      <rect x="790" y="168" width="135" height="85" rx="3"/>
+      <path d="M25 143 H260 M25 308 H260 M410 185 H745 M790 210 H925" fill="none"/>
+    </g>
+    <g text-anchor="middle" font-size="13">
+      <text x="142" y="121">«PHP module»</text><text x="142" y="137" font-weight="bold">index.php</text>
+      <text x="142" y="286">«PHP module»</text><text x="142" y="302" font-weight="bold">catalog.php</text>
+      <text x="577" y="145">«PHP module»</text><text x="577" y="165" font-size="16" font-weight="bold">includes/product_card.php</text>
+      <text x="857" y="187">«built-in class»</text><text x="857" y="204" font-weight="bold">PDO</text>
+    </g>
+    <g font-size="14">
+      <text x="38" y="165">Выборка 6 товаров</text><text x="38" y="330">Выборка каталога</text>
+      <text x="424" y="208">+ renderProductCard(product, isCatalog)</text>
+      <text x="424" y="235">Общий вывод полей</text><text x="424" y="258">Кнопки и оформление по варианту</text>
+      <text x="805" y="234">+ query(sql)</text>
+    </g>
+    <g stroke="#334155" stroke-width="1.5" stroke-dasharray="6 5" fill="none" marker-end="url(#a)">
+      <path d="M260 170 H410"/><path d="M260 330 H345 V270 H410"/>
+      <path d="M260 110 H760 V180 H790"/><path d="M260 355 H770 V242 H790"/>
+    </g>
+  </g>
+</svg>

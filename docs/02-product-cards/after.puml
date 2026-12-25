@@ -1,0 +1,15 @@
+@startuml
+title После рефакторинга карточек
+class "index.php" as Home <<PHP module>>
+class "catalog.php" as Catalog <<PHP module>>
+class "includes/product_card.php" as Card <<PHP module>> {
+  {static} +renderProductCard(product: array, isCatalog: bool): void
+}
+class "PDO" as PDO <<PHP built-in>> {
+  +query(sql)
+}
+Home ..> Card : renderProductCard(false)
+Catalog ..> Card : renderProductCard(true)
+Home ..> PDO : выборка 6 товаров
+Catalog ..> PDO : выборка каталога
+@enduml
