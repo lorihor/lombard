@@ -1,0 +1,1 @@
+<?php require_once __DIR__.'/../config/database.php';require_once __DIR__.'/../includes/auth.php';requireAdmin();$id=(int)$_GET['id'];$s=$pdo->prepare("DELETE FROM products WHERE id=?");$s->execute([$id]);header('Location: /admin/products.php');exit;
