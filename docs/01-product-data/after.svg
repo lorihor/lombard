@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="510" viewBox="0 0 1000 510">
+  <defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L10 6 L1 11" fill="none" stroke="#334155" stroke-width="1.5"/></marker></defs>
+  <rect width="1000" height="510" fill="#fff"/>
+  <g font-family="Arial, sans-serif" fill="#172033">
+    <text x="30" y="36" font-size="24" font-weight="bold">После рефакторинга</text>
+    <text x="30" y="62" font-size="14">ProductData объединяет поля и порядок параметров сохранения</text>
+    <g fill="#f1f5f9" stroke="#475569" stroke-width="1.5">
+      <rect x="30" y="105" width="275" height="95" rx="3"/>
+      <rect x="30" y="285" width="275" height="95" rx="3"/>
+      <rect x="490" y="95" width="275" height="365" rx="3" fill="#e0f2fe"/>
+      <rect x="810" y="180" width="165" height="105" rx="3"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="167" y="127" font-size="13">«PHP module»</text>
+      <text x="167" y="151" font-size="15" font-weight="bold">admin/product_add.php</text>
+      <text x="167" y="177" font-size="13">INSERT</text>
+      <text x="167" y="307" font-size="13">«PHP module»</text>
+      <text x="167" y="331" font-size="15" font-weight="bold">admin/product_edit.php</text>
+      <text x="167" y="357" font-size="13">SELECT / UPDATE</text>
+      <text x="627" y="118" font-size="13">«readonly class»</text>
+      <text x="627" y="142" font-size="18" font-weight="bold">ProductData</text>
+      <text x="892" y="203" font-size="13">«built-in class»</text>
+      <text x="892" y="226" font-size="17" font-weight="bold">PDO</text>
+    </g>
+    <g stroke="#475569" fill="none"><path d="M490 155 H765 M490 345 H765 M810 237 H975"/></g>
+    <g font-size="15">
+      <text x="505" y="180">+ name: string</text>
+      <text x="505" y="202">+ shortDescription: string</text>
+      <text x="505" y="224">+ description: string</text>
+      <text x="505" y="246">+ price: float</text>
+      <text x="505" y="268">+ image: string</text>
+      <text x="505" y="290">+ category: string</text>
+      <text x="505" y="312">+ quantity: int</text>
+      <text x="505" y="375">+ fromPost(form): ProductData</text>
+      <text x="505" y="400">+ toSqlParameters(): array</text>
+      <text x="820" y="263" font-size="13">+ prepare(query)</text>
+    </g>
+    <g stroke="#334155" stroke-width="1.5" stroke-dasharray="6 5" fill="none" marker-end="url(#arrow)">
+      <path d="M305 150 H490"/><path d="M305 330 H490"/>
+      <path d="M305 115 H390 V80 H790 V210 H810"/>
+      <path d="M305 365 H415 V480 H790 V260 H810"/>
+    </g>
+    <g font-size="13"><text x="345" y="141">creates</text><text x="345" y="321">creates</text></g>
+  </g>
+</svg>

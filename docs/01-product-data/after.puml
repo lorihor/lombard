@@ -1,0 +1,25 @@
+@startuml
+title После рефакторинга — участок управления товарами
+class "admin/product_add.php" as Add <<PHP module>> {
+  +formFields(): string
+}
+class "admin/product_edit.php" as Edit <<PHP module>>
+class "Lombard\ProductData" as Data <<readonly>> {
+  +name: string
+  +shortDescription: string
+  +description: string
+  +price: float
+  +image: string
+  +category: string
+  +quantity: int
+  {static} +fromPost(form: array): ProductData
+  +toSqlParameters(): array
+}
+class "PDO" as PDO <<PHP built-in>> {
+  +prepare(query)
+}
+Add ..> Data : creates
+Edit ..> Data : creates
+Add ..> PDO : INSERT
+Edit ..> PDO : SELECT / UPDATE
+@enduml
