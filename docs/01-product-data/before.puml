@@ -1,0 +1,23 @@
+@startuml
+title До рефакторинга — участок управления товарами
+class "admin/product_add.php" as Add <<PHP module>> {
+  +formFields(): string
+  {static} обработка POST и INSERT
+}
+class "admin/product_edit.php" as Edit <<PHP module>> {
+  {static} обработка GET / POST и UPDATE
+}
+class "PDO" as PDO <<PHP built-in>> {
+  +prepare(query)
+}
+Add ..> PDO : INSERT
+Edit ..> PDO : SELECT / UPDATE
+note bottom of Add
+  POST: name, short_description, description,
+  price, image, category, quantity
+end note
+note bottom of Edit
+  Та же группа полей POST;
+  для UPDATE также передаётся id.
+end note
+@enduml

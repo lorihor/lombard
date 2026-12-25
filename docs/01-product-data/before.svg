@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="465" viewBox="0 0 1000 465">
+  <defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L10 6 L1 11" fill="none" stroke="#334155" stroke-width="1.5"/></marker></defs>
+  <rect width="1000" height="465" fill="#fff"/>
+  <g font-family="Arial, sans-serif" fill="#172033">
+    <text x="30" y="36" font-size="24" font-weight="bold">До рефакторинга</text>
+    <text x="30" y="62" font-size="14">Диаграмма участка управления товарами · существующий процедурный PHP</text>
+    <g stroke="#475569" stroke-width="1.5" fill="#f1f5f9">
+      <rect x="30" y="95" width="320" height="138" rx="3"/>
+      <rect x="30" y="270" width="320" height="120" rx="3"/>
+      <rect x="735" y="160" width="235" height="105" rx="3"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="190" y="117" font-size="13">«PHP module»</text>
+      <text x="190" y="140" font-size="16" font-weight="bold">admin/product_add.php</text>
+      <text x="190" y="292" font-size="13">«PHP module»</text>
+      <text x="190" y="315" font-size="16" font-weight="bold">admin/product_edit.php</text>
+      <text x="852" y="183" font-size="13">«built-in class»</text>
+      <text x="852" y="207" font-size="17" font-weight="bold">PDO</text>
+    </g>
+    <g stroke="#475569" fill="none"><path d="M30 150 H350 M30 325 H350 M735 218 H970"/></g>
+    <g font-size="14">
+      <text x="42" y="174">+ formFields(): string</text>
+      <text x="42" y="197">POST → 7 полей → INSERT</text>
+      <text x="42" y="220">Чтение и приведение типов</text>
+      <text x="42" y="350">GET / POST → SELECT, UPDATE</text>
+      <text x="42" y="374">Повторное чтение 7 полей</text>
+      <text x="747" y="244">+ prepare(query)</text>
+    </g>
+    <g stroke="#334155" stroke-width="1.5" stroke-dasharray="6 5" fill="none" marker-end="url(#arrow)">
+      <path d="M350 170 H735"/><path d="M350 340 H690 V244 H735"/>
+    </g>
+    <g font-size="14"><text x="515" y="161">INSERT</text><text x="456" y="331">SELECT / UPDATE</text></g>
+    <path d="M385 385 H960" stroke="#cbd5e1"/>
+    <text x="385" y="410" font-size="14">Оба модуля читают name, short_description, description,</text>
+    <text x="385" y="432" font-size="14">price, image, category, quantity. UPDATE также получает id.</text>
+  </g>
+</svg>
