@@ -1,0 +1,21 @@
+@startuml
+title До рефакторинга карточек
+class "index.php" as Home <<PHP module>> {
+  {static} вывод карточки и ссылки «Подробнее»
+}
+class "catalog.php" as Catalog <<PHP module>> {
+  {static} вывод карточки и формы корзины
+}
+class "PDO" as PDO <<PHP built-in>> {
+  +query(sql)
+}
+Home ..> PDO : выборка 6 товаров
+Catalog ..> PDO : выборка каталога
+note bottom of Home
+  Изображение, название, описание,
+  цена и ссылка выводятся здесь.
+end note
+note bottom of Catalog
+  Те же поля выводятся повторно.
+end note
+@enduml

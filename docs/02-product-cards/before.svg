@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="385" viewBox="0 0 900 385">
+  <defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L10 6 L1 11" fill="none" stroke="#334155" stroke-width="1.5"/></marker></defs>
+  <rect width="900" height="385" fill="white"/>
+  <g font-family="Arial, sans-serif" fill="#172033">
+    <text x="25" y="34" font-size="24" font-weight="bold">До рефакторинга</text>
+    <text x="25" y="59" font-size="14">Карточка товара выводится в двух PHP-модулях</text>
+    <g fill="#f1f5f9" stroke="#475569" stroke-width="1.5">
+      <rect x="25" y="90" width="335" height="120" rx="3"/>
+      <rect x="25" y="240" width="335" height="120" rx="3"/>
+      <rect x="665" y="150" width="205" height="105" rx="3"/>
+      <path d="M25 135 H360 M25 285 H360 M665 195 H870" fill="none"/>
+    </g>
+    <g text-anchor="middle" font-size="13">
+      <text x="192" y="109">«PHP module»</text><text x="192" y="127" font-size="16" font-weight="bold">index.php</text>
+      <text x="192" y="259">«PHP module»</text><text x="192" y="277" font-size="16" font-weight="bold">catalog.php</text>
+      <text x="767" y="170">«built-in class»</text><text x="767" y="188" font-size="16" font-weight="bold">PDO</text>
+    </g>
+    <g font-size="14">
+      <text x="38" y="156">Изображение, название, описание</text><text x="38" y="179">Цена, ссылка «Подробнее»</text><text x="38" y="200">Выборка последних 6 товаров</text>
+      <text x="38" y="306">Изображение, название, описание</text><text x="38" y="328">Цена, ссылка, форма корзины</text><text x="38" y="349">Выборка каталога</text>
+      <text x="678" y="221">+ query(sql)</text>
+      <text x="383" y="111">Повторяется вывод полей</text><text x="383" y="130">и обработка значений.</text>
+    </g>
+    <g stroke="#334155" stroke-width="1.5" stroke-dasharray="6 5" fill="none" marker-end="url(#a)">
+      <path d="M360 195 H600 V175 H665"/><path d="M360 340 H630 V235 H665"/>
+    </g>
+  </g>
+</svg>
