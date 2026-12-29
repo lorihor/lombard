@@ -33,3 +33,8 @@
 
 Примечание:
 В config/database.php уже прописан хост MySQL-8.0 (как требуется в OSP 6).
+
+Архитектура проекта
+Общая диаграмма исходной версии (до рефакторинга)
+docs/architecture/lombard-before-refactoring.svg
+Копия PNG: docs/architecture/lombard-before-refactoring.png

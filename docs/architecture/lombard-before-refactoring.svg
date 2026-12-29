@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1820" viewBox="0 0 2400 1820">
+<rect width="2400" height="1820" fill="#ffffff"/>
+<text x="55" y="77" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#172033">Ломбард — структура исходного проекта</text>
+<text x="55" y="116" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="#475569">До рефакторинга · версия 1db2384 · PHP 8.2 / MySQL</text>
+<text x="55" y="153" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#475569">Модули обозначают PHP-файлы. PDO — встроенный класс. Таблицы показаны по database/lombard.sql.</text>
+<rect x="45" y="180" width="745" height="905" rx="12" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<rect x="870" y="180" width="650" height="905" rx="12" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<rect x="1600" y="180" width="755" height="905" rx="12" fill="#eaf5fb" stroke="#7da6bd" stroke-width="2"/>
+<text x="65" y="227" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#172033">Публичные страницы</text>
+<text x="890" y="227" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#172033">Администрирование</text>
+<text x="1620" y="227" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#172033">Общие модули и среда</text>
+<rect x="65" y="242" width="705" height="84" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="81" y="275" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#172033">index.php</text>
+<text x="81" y="303" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#334155">Главная, последние товары</text>
+<text x="650" y="272" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#075985">D V</text>
+<rect x="65" y="343" width="705" height="84" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="81" y="376" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#172033">catalog.php</text>
+<text x="81" y="404" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#334155">Список товаров</text>
+<text x="650" y="373" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#075985">D V</text>
+<rect x="65" y="444" width="705" height="84" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="81" y="477" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#172033">product.php</text>
+<text x="81" y="505" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#334155">Карточка товара</text>
+<text x="650" y="474" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#075985">D V</text>
+<rect x="65" y="545" width="705" height="84" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="81" y="578" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#172033">cart.php</text>
+<text x="81" y="606" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#334155">Корзина и расчёт суммы</text>
+<text x="650" y="575" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#075985">D V S</text>
+<rect x="65" y="646" width="705" height="84" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="81" y="679" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#172033">login.php</text>
+<text x="81" y="707" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#334155">Вход и запись пользователя в сессию</text>
+<text x="650" y="676" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#075985">D V S</text>
+<rect x="65" y="747" width="705" height="84" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="81" y="780" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#172033">register.php</text>
+<text x="81" y="808" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#334155">Проверка формы и регистрация</text>
+<text x="650" y="777" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#075985">D V S</text>
+<rect x="65" y="848" width="705" height="84" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="81" y="881" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#172033">reviews.php</text>
+<text x="81" y="909" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#334155">Чтение и добавление отзывов</text>
+<text x="650" y="878" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#075985">D A V</text>
+<rect x="65" y="949" width="705" height="84" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="81" y="982" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#172033">logout.php</text>
+<text x="81" y="1010" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#334155">Завершение сессии</text>
+<text x="650" y="979" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#075985">S</text>
+<rect x="890" y="242" width="610" height="84" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="906" y="275" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#172033">admin/index.php</text>
+<text x="906" y="303" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#334155">Главная панели администратора</text>
+<text x="1380" y="272" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#075985">D A V</text>
+<rect x="890" y="363" width="610" height="84" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="906" y="396" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#172033">admin/products.php</text>
+<text x="906" y="424" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#334155">Список товаров</text>
+<text x="1380" y="393" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#075985">D A V</text>
+<rect x="890" y="484" width="610" height="84" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="906" y="517" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#172033">admin/product_add.php</text>
+<text x="906" y="545" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#334155">Добавление товара, formFields()</text>
+<text x="1380" y="514" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#075985">D A V</text>
+<rect x="890" y="605" width="610" height="84" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="906" y="638" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#172033">admin/product_edit.php</text>
+<text x="906" y="666" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#334155">Загрузка и изменение товара</text>
+<text x="1380" y="635" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#075985">D A V</text>
+<rect x="890" y="726" width="610" height="84" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="906" y="759" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#172033">admin/product_delete.php</text>
+<text x="906" y="787" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#334155">Удаление товара</text>
+<text x="1380" y="756" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#075985">D A</text>
+<text x="895" y="903" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#475569">Все файлы панели вызывают</text>
+<text x="895" y="934" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#475569">requireAdmin() из includes/auth.php.</text>
+<text x="895" y="991" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#475569">D, A, V, S — связи с общими</text>
+<text x="895" y="1018" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#475569">модулями и сессией, см. справа.</text>
+<rect x="1620" y="242" width="650" height="94" rx="8" fill="#ffffff" stroke="#7da6bd" stroke-width="2"/>
+<text x="1636" y="276" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#172033">config/database.php</text>
+<text x="1636" y="308" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#334155">D  ·  Создаёт соединение $pdo</text>
+<rect x="1620" y="358" width="650" height="94" rx="8" fill="#ffffff" stroke="#7da6bd" stroke-width="2"/>
+<text x="1636" y="392" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#172033">includes/auth.php</text>
+<text x="1636" y="424" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#334155">A  ·  requireLogin(), requireAdmin()</text>
+<rect x="1620" y="474" width="650" height="94" rx="8" fill="#ffffff" stroke="#7da6bd" stroke-width="2"/>
+<text x="1636" y="508" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#172033">includes/header.php</text>
+<text x="1636" y="540" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#334155">V  ·  Начало HTML, меню, запуск сессии</text>
+<rect x="1620" y="590" width="650" height="94" rx="8" fill="#ffffff" stroke="#7da6bd" stroke-width="2"/>
+<text x="1636" y="624" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#172033">includes/footer.php</text>
+<text x="1636" y="656" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#334155">V  ·  Конец HTML, подключение JS</text>
+<rect x="1620" y="706" width="650" height="94" rx="8" fill="#ffffff" stroke="#7da6bd" stroke-width="2"/>
+<text x="1636" y="740" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#172033">PDO</text>
+<text x="1636" y="772" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#334155">Класс PHP  ·  query(), prepare()</text>
+<rect x="1620" y="822" width="650" height="94" rx="8" fill="#ffffff" stroke="#7da6bd" stroke-width="2"/>
+<text x="1636" y="856" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#172033">PHP session</text>
+<text x="1636" y="888" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#334155">S  ·  $_SESSION: user, cart</text>
+<rect x="1620" y="938" width="650" height="94" rx="8" fill="#ffffff" stroke="#7da6bd" stroke-width="2"/>
+<text x="1636" y="972" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#172033">assets/</text>
+<text x="1636" y="1004" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#334155">CSS, JavaScript, изображения</text>
+<polyline points="2270,288 2320,288 2320,752 2270,752" fill="none" stroke="#0369a1" stroke-width="3" stroke-dasharray="9 7"/>
+<polyline points="2283.3,745.1 2270.0,752.0 2283.3,758.9" fill="none" stroke="#0369a1" stroke-width="3"/>
+<polyline points="410,1085 410,1110 1550,1110" fill="none" stroke="#0369a1" stroke-width="3" stroke-dasharray="9 7"/>
+<polyline points="1195,1085 1195,1110" fill="none" stroke="#0369a1" stroke-width="3" stroke-dasharray="9 7"/>
+<polyline points="1550,1110 1550,289 1620,289" fill="none" stroke="#0369a1" stroke-width="3" stroke-dasharray="9 7"/>
+<polyline points="1606.7,295.9 1620.0,289.0 1606.7,282.1" fill="none" stroke="#0369a1" stroke-width="3"/>
+<text x="455" y="1140" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#0369a1">D: страницы обращаются к соединению с БД</text>
+<rect x="45" y="1170" width="2310" height="590" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="65" y="1218" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#172033">База данных lombard</text>
+<text x="510" y="1215" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#475569">PDO выполняет SQL. Связи таблиц показаны по исходной схеме.</text>
+<polyline points="2270,752 2375,752 2375,1208 2355,1208" fill="none" stroke="#0369a1" stroke-width="3" stroke-dasharray="9 7"/>
+<polyline points="2368.3,1201.1 2355.0,1208.0 2368.3,1214.9" fill="none" stroke="#0369a1" stroke-width="3"/>
+<rect x="75" y="1245" width="700" height="390" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="95" y="1289" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#172033">«table»  users</text>
+<polyline points="75,1300 775,1300" fill="none" stroke="#94a3b8" stroke-width="3"/>
+<text x="95" y="1337" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#334155">id : INT  PK</text>
+<text x="95" y="1385" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#334155">surname, name, patronymic</text>
+<text x="95" y="1433" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#334155">email : VARCHAR  UNIQUE</text>
+<text x="95" y="1481" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#334155">password : VARCHAR</text>
+<text x="95" y="1529" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#334155">role : user / admin</text>
+<text x="95" y="1577" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#334155">created_at : TIMESTAMP</text>
+<rect x="825" y="1245" width="700" height="390" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="845" y="1289" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#172033">«table»  products</text>
+<polyline points="825,1300 1525,1300" fill="none" stroke="#94a3b8" stroke-width="3"/>
+<text x="845" y="1337" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#334155">id : INT  PK</text>
+<text x="845" y="1385" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#334155">name, short_description, description</text>
+<text x="845" y="1433" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#334155">price : DECIMAL(12,2)</text>
+<text x="845" y="1481" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#334155">image, category</text>
+<text x="845" y="1529" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#334155">quantity : INT</text>
+<text x="845" y="1577" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#334155">created_at : TIMESTAMP</text>
+<rect x="1575" y="1245" width="700" height="390" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="1595" y="1289" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#172033">«table»  reviews</text>
+<polyline points="1575,1300 2275,1300" fill="none" stroke="#94a3b8" stroke-width="3"/>
+<text x="1595" y="1337" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#334155">id : INT  PK</text>
+<text x="1595" y="1385" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#334155">product_id : INT  FK</text>
+<text x="1595" y="1433" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#334155">user_id : INT  FK</text>
+<text x="1595" y="1481" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#334155">rating : TINYINT</text>
+<text x="1595" y="1529" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#334155">text : TEXT</text>
+<text x="1595" y="1577" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#334155">created_at : TIMESTAMP</text>
+<polyline points="1850,1635 1850,1675 425,1675 425,1635" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<polyline points="431.9,1648.3 425.0,1635.0 418.1,1648.3" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<polyline points="2000,1635 2000,1708 1175,1708 1175,1635" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<polyline points="1181.9,1648.3 1175.0,1635.0 1168.1,1648.3" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<text x="760" y="1670" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#6d28d9">user_id → users.id</text>
+<text x="1350" y="1703" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#6d28d9">product_id → products.id</text>
+<text x="55" y="1800" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#475569">D — БД    A — проверка доступа    V — HTML-шаблоны    S — сессия    Пунктир — зависимость    Стрелки таблиц — внешние ключи</text>
+</svg>
