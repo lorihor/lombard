@@ -1,11 +1,10 @@
 <?php
-require_once __DIR__.'/config/database.php'; if(session_status()===PHP_SESSION_NONE)session_start();
+require_once __DIR__.'/config/database.php';require_once __DIR__.'/includes/registration_validation.php'; if(session_status()===PHP_SESSION_NONE)session_start();
 $error='';
 if($_SERVER['REQUEST_METHOD']==='POST'){
  $surname=trim($_POST['surname']??'');$name=trim($_POST['name']??'');$patronymic=trim($_POST['patronymic']??'');$email=trim($_POST['email']??'');$pass=$_POST['password']??'';
- if(($_POST['captcha']??'')!=='7')$error='Неверная CAPTCHA. Решите пример: 3 + 4 = ?';
- elseif(!$surname||!$name||!filter_var($email,FILTER_VALIDATE_EMAIL)||strlen($pass)<6)$error='Заполните поля корректно. Пароль — минимум 6 символов.';
- else{
+ $error=registrationValidationError($surname,$name,$email,$pass,$_POST['captcha']??'');
+ if($error===''){
   $s=$pdo->prepare("SELECT id FROM users WHERE email=?");$s->execute([$email]);
   if($s->fetch())$error='Пользователь с таким email уже существует.';
   else{$s=$pdo->prepare("INSERT INTO users(surname,name,patronymic,email,password,role) VALUES(?,?,?,?,?, 'user')");
