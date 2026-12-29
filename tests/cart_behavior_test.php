@@ -10,6 +10,10 @@ $files = [];
 try {
     copy($root . '/cart.php', $tmp . '/cart.php');
     $files[] = 'cart.php';
+    if (is_file($root . '/includes/cart_summary.php')) {
+        copy($root . '/includes/cart_summary.php', $tmp . '/includes/cart_summary.php');
+        $files[] = 'includes/cart_summary.php';
+    }
     $stubs = [
         'config/database.php' => <<<'STUB'
 <?php

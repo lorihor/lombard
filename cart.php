@@ -1,5 +1,5 @@
 <?php
-require_once __DIR__.'/config/database.php';
+require_once __DIR__.'/config/database.php';require_once __DIR__.'/includes/cart_summary.php';
 if(session_status()===PHP_SESSION_NONE)session_start();
 if(!isset($_SESSION['cart']))$_SESSION['cart']=[];
 if($_SERVER['REQUEST_METHOD']==='POST'){
@@ -13,7 +13,8 @@ $cartItems=[];$cartTotal=0;
 if($_SESSION['cart']){
  $productIds=array_keys($_SESSION['cart']);$placeholders=implode(',',array_fill(0,count($productIds),'?'));
  $productStatement=$pdo->prepare("SELECT * FROM products WHERE id IN ($placeholders)");$productStatement->execute($productIds);
- foreach($productStatement as $product){$product['quantity']=$_SESSION['cart'][$product['id']];$product['sum']=$product['price']*$product['quantity'];$cartTotal+=$product['sum'];$cartItems[]=$product;}
+ $summary=buildCartSummary($productStatement, $_SESSION['cart']);
+ $cartItems=$summary['items'];$cartTotal=$summary['total'];
 }
 $pageTitle='Корзина';require __DIR__.'/includes/header.php';
 ?>
