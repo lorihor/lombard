@@ -18,6 +18,10 @@ try {
         copy($root . '/includes/product_card.php', $tmp . '/includes/product_card.php');
         $files[] = 'includes/product_card.php';
     }
+    if (is_file($root . '/includes/product_queries.php')) {
+        copy($root . '/includes/product_queries.php', $tmp . '/includes/product_queries.php');
+        $files[] = 'includes/product_queries.php';
+    }
     $stubs = [
         'config/database.php' => <<<'STUB'
 <?php
