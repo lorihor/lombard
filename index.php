@@ -1,8 +1,9 @@
 <?php
+const HOME_PRODUCT_LIMIT = 6;
 require_once __DIR__.'/config/database.php';require_once __DIR__.'/includes/product_card.php';
 $pageTitle='Главная — Ломбард';
 require __DIR__.'/includes/header.php';
-$stmt=$pdo->query("SELECT * FROM products ORDER BY id DESC LIMIT 6");
+$stmt=$pdo->query("SELECT * FROM products ORDER BY id DESC LIMIT " . HOME_PRODUCT_LIMIT);
 $products=$stmt->fetchAll();
 ?>
 <div class="hero p-5 rounded-4 mb-5">
