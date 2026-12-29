@@ -1,8 +1,8 @@
 <?php
 require_once __DIR__.'/config/database.php';if(session_status()===PHP_SESSION_NONE)session_start();$error='';
 if($_SERVER['REQUEST_METHOD']==='POST'){
- $s=$pdo->prepare("SELECT * FROM users WHERE email=?");$s->execute([trim($_POST['email']??'')]);$u=$s->fetch();
- if($u&&password_verify($_POST['password']??'',$u['password'])){$_SESSION['user']=$u;header('Location: /');exit;}else$error='Неверный email или пароль.';
+ $userStatement=$pdo->prepare("SELECT * FROM users WHERE email=?");$userStatement->execute([trim($_POST['email']??'')]);$user=$userStatement->fetch();
+ if($user&&password_verify($_POST['password']??'',$user['password'])){$_SESSION['user']=$user;header('Location: /');exit;}else$error='Неверный email или пароль.';
 }
 $pageTitle='Вход';require __DIR__.'/includes/header.php';
 ?>
